@@ -1,5 +1,13 @@
 # Steps to setup your machine in order to be able to work with cvGPUSpeedup and FusedKernel
 
+## System minimum requirements
+### NVIDIA
+You need a PC with an NVIDIA GPU of any architecture supported in nvcc 11.8 and nvcc 12.3.
+### AMD
+We expect the library to be compilable with ROCm HIP, but we did not test it. Check ROCm AMD hardware compatibility to know which AMD GPU's you could test. Actually, if you try with an AMD GPU we would love you to let us know :)
+### Intel
+Intel GPU's are programmed with either OpenCL or SYCL. At this moment we don't support any of the two API's. 
+ 
 ## Common steps
 ### Linux
 ### Windows
