@@ -1,5 +1,9 @@
 # Steps to setup your machine in order to be able to work with cvGPUSpeedup and FusedKernel
 
+## Common steps
+## Linux
+## Windows
+
 ## To use FusedKernel in your code
 ### Linux
 ### Windows
